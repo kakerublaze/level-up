@@ -1,0 +1,383 @@
+# ===============================
+# CRITICAL SECURITY FILES
+# ===============================
+# Environment variables and secrets
+.env
+.env.*
+*.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+# Firebase configuration files
+lib/firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+firebase.json
+.firebaserc
+
+# API keys and credentials
+**/apikeys.dart
+**/secrets.dart
+**/credentials.dart
+**/config/keys.dart
+**/config/secrets.dart
+*.credentials
+api_keys.txt
+
+# Signing certificates and keystores
+*.keystore
+*.jks
+*.p12
+*.pem
+*.crt
+*.key
+*.pfx
+*.mobileprovision
+android/key.properties
+android/app/*.keystore
+android/app/*.jks
+ios/certificates/
+ios/profiles/
+
+# Auth tokens and session files
+*.token
+auth.json
+token.json
+session.json
+
+# ===============================
+# Flutter / Dart Core
+# ===============================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+build/
+.metadata
+
+# Coverage and test reports
+coverage/
+test/.test_coverage.dart
+lcov.info
+
+# Flutter version management
+.fvm/
+flutter_*.txt
+flutter_export_environment.sh
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.config.dart
+*.gr.dart
+*.chopper.dart
+**/*.g.dart
+**/*.freezed.dart
+
+# ===============================
+# Android Specific
+# ===============================
+android/.gradle/
+android/.idea/
+android/local.properties
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/gradle-wrapper.jar
+android/.externalNativeBuild/
+android/.cxx/
+android/app/debug/
+android/app/release/
+android/app/profile/
+
+# Android generated files
+*.iml
+*.hprof
+*.ap_
+*.dex
+*.class
+.gradle
+gradle-app.setting
+
+# Proguard
+android/app/proguard/
+android/app/proguard-rules.pro
+
+# ===============================
+# iOS Specific
+# ===============================
+ios/.generated/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/Flutter.podspec
+ios/Flutter/Flutter.framework
+ios/Pods/
+ios/Podfile.lock
+ios/Runner/GeneratedPluginRegistrant.*
+ios/.symlinks/
+ios/ServiceDefinitions.json
+ios/Runner/Assets.xcassets/AppIcon.appiconset/
+
+# Xcode user-specific files
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+*.moved-aside
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pbxuser
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+
+# Xcode build files
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.app
+
+# CocoaPods
+Pods/
+!Podfile
+!Podfile.lock
+
+# Fastlane
+ios/fastlane/report.xml
+ios/fastlane/Preview.html
+ios/fastlane/screenshots
+ios/fastlane/test_output
+ios/fastlane/.env*
+
+# ===============================
+# macOS Specific
+# ===============================
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/Podfile.lock
+macos/.symlinks/
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# ===============================
+# Windows Specific
+# ===============================
+windows/flutter/ephemeral/
+windows/CMakeFiles/
+windows/cmake_install.cmake
+windows/CMakeCache.txt
+windows/runner.sln
+*.pdb
+*.obj
+*.dll
+*.exe
+*.ilk
+*.idb
+*.lib
+*.exp
+
+# ===============================
+# Linux Specific
+# ===============================
+linux/flutter/ephemeral/
+*.o
+*.so
+*.a
+
+# ===============================
+# Web Specific
+# ===============================
+web/.firebase/
+web/firebase-debug.log
+web/firestore-debug.log
+web/pubspec.lock
+.firebase/
+
+# ===============================
+# IDE & Editors
+# ===============================
+# Visual Studio Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+out/
+local.properties
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ===============================
+# Operating System Files
+# ===============================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ===============================
+# Database & Storage
+# ===============================
+*.db
+*.sqlite
+*.sqlite3
+*.realm
+*.db-shm
+*.db-wal
+
+# ===============================
+# Logs & Temporary Files
+# ===============================
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===============================
+# Build & Distribution
+# ===============================
+# APK files
+*.apk
+*.aab
+
+# iOS build files
+*.ipa
+*.xcarchive
+
+# Release files
+app-release.apk
+app-release.aab
+
+# ===============================
+# Testing & Debug
+# ===============================
+test_driver/
+integration_test/screenshots/
+screenshots/
+*.trace
+*.dmp
+*.stackdump
+
+# ===============================
+# Documentation Build
+# ===============================
+doc/api/
+.docusaurus/
+
+# ===============================
+# Dependency Directories
+# ===============================
+node_modules/
+jspm_packages/
+
+# ===============================
+# Crash Logs & Error Reports
+# ===============================
+*.crashlog
+crash_report/
+error_log.txt
+
+# ===============================
+# CI/CD (Keep configs but ignore outputs)
+# ===============================
+.circleci/
+.github/
+!.github/workflows/
+*.tfstate
+*.tfstate.backup
+
+# ===============================
+# Miscellaneous
+# ===============================
+*.pid
+*.seed
+*.pid.lock
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.nuxt
+dist/
+.cache/
+.parcel-cache/
+.next/
+.vercel
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.vscode-test
